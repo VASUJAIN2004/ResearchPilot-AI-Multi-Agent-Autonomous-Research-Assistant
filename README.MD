@@ -90,3 +90,4 @@ streamlit run app.py
 The application is intended for deployment using Streamlit Community Cloud.
 
 ## Author
+VASU JAIN
