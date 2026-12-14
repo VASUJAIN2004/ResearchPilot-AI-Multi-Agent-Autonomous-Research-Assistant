@@ -2,6 +2,8 @@
 
 ResearchPilot AI is an AI-powered research assistant designed to automate research workflows using multiple specialized AI agents. It helps users gather information, process research queries, and generate structured responses through an interactive Streamlit interface.
 
+blob:https://chatgpt.com/3be4555b-d2cd-46f4-b2cf-139c6f5821f3
+
 ## Features
 
 - **Multi-Agent Architecture:** Uses specialized AI agents to handle different research tasks.
