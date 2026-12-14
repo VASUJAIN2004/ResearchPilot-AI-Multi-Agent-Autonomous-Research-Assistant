@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap');
+
+.stApp {background: #FFD93D;}
+header[data-testid="stHeader"] {background: transparent;}
+.block-container {max-width: 1000px; padding-top: 3.5rem;}
+h1, h2, h3, .name, .stApp button p {font-family: 'Bricolage Grotesque', sans-serif !important;}
+.st-key-search, .st-key-paper, .node, [data-testid="stMetric"] {
+  border: 3px solid #141414 !important; border-radius: 18px !important; box-shadow: 6px 6px 0 #141414;}
+.hero {text-align: center; margin-bottom: 1.5rem;}
+.hero h1 {color: #141414; font-size: clamp(2.4rem, 6vw, 4.4rem); font-weight: 800; line-height: 1.05;}
+.hero p {color: #141414; font-size: 1.15rem; margin: 0;}
+.st-key-search {background: #FFFFFF; padding: 1.3rem;}
+.stApp input {font-size: 1.1rem;}
+.st-key-search [data-baseweb="input"] {border: 2px solid #141414;}
+.stApp [data-testid="stFormSubmitButton"] button {background: #141414; border-color: #141414; min-height: 3.2rem;}
+.relay {display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1.1rem; margin: 2rem 0;}
+.node {background: #FFFFFF; padding: 1rem; color: #141414;}
+.node.running, .node.done {background: var(--c);}
+.node.running {animation: bounce .8s ease-in-out infinite alternate;}
+.node.failed {background: #FF3B30;}
+.orb {font-size: 2.2rem; font-weight: 800; line-height: 1;}
+.name {font-size: 1.4rem; font-weight: 800;}
+.task {font-size: .85rem; min-height: 2.6em;}
+.state {display: inline-block; background: #141414; color: #FFFFFF; border-radius: 99px; padding: .1rem .7rem; font-size: .8rem;}
+@keyframes bounce {from {transform: translateY(0);} to {transform: translateY(-9px);}}
+@media (prefers-reduced-motion: reduce) {.node.running {animation: none;}}
+[data-testid="stMetric"] {background: #FFFFFF;}
+.st-key-paper {background: #FFFFFF; padding: 2rem clamp(1rem, 4vw, 3rem);}
+.stTabs [data-testid="stMarkdownContainer"] p {font-size: 1.05rem;}
+[data-testid="stVerticalBlockBorderWrapper"] {background: #FFFFFF;}
